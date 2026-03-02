@@ -1,0 +1,31 @@
+export const Gents = {
+title:"Gents Fashion",
+image1:"assests/Men/1.png",
+image2:"assests/Men/2.png",
+image3:"assests/Men/3.png",
+image4:"assests/Men/4.png",
+image5:"assests/Men/5.png",
+image6:"assests/Men/6.png",
+price1:"459 INR",
+price2:"559 INR",
+price3:"659 INR",
+price4:"759 INR",
+price5:"859 INR",
+price6:"959 INR",
+}
+
+export const Ladies = {
+title:"ladiesFasion",
+image1:"assests/Women/1.png",
+image2:"assests/Women/2.png",
+image3:"assests/Women/3.png",
+image4:"assests/Women/4.png",
+image5:"assests/Women/5.png",
+image6:"assests/Women/6.png",
+price1:"459 INR",
+price2:"559 INR",
+price3:"659 INR",
+price4:"759 INR",
+price5:"859 INR",
+price6:"959 INR",
+}
